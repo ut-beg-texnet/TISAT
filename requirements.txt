@@ -1,0 +1,10 @@
+colebrook
+matplotlib
+numpy
+pandas
+pint
+pyproj
+requests
+scipy
+selenium
+sodapy
